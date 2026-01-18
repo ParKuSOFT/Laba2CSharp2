@@ -1,0 +1,25 @@
+﻿
+Microsoft Visual Studio Solution File, Format Version 12.00
+# Visual Studio Version 17
+VisualStudioVersion = 17.13.35913.81 d17.13
+MinimumVisualStudioVersion = 10.0.40219.1
+Project("{FAE04EC0-301F-11D3-BF4B-00C04F79EFBC}") = "Laba2CSharp2", "Laba2CSharp2.csproj", "{092BF294-B9C4-48F9-A3EB-2674BC3C8254}"
+EndProject
+Global
+	GlobalSection(SolutionConfigurationPlatforms) = preSolution
+		Debug|Any CPU = Debug|Any CPU
+		Release|Any CPU = Release|Any CPU
+	EndGlobalSection
+	GlobalSection(ProjectConfigurationPlatforms) = postSolution
+		{092BF294-B9C4-48F9-A3EB-2674BC3C8254}.Debug|Any CPU.ActiveCfg = Debug|Any CPU
+		{092BF294-B9C4-48F9-A3EB-2674BC3C8254}.Debug|Any CPU.Build.0 = Debug|Any CPU
+		{092BF294-B9C4-48F9-A3EB-2674BC3C8254}.Release|Any CPU.ActiveCfg = Release|Any CPU
+		{092BF294-B9C4-48F9-A3EB-2674BC3C8254}.Release|Any CPU.Build.0 = Release|Any CPU
+	EndGlobalSection
+	GlobalSection(SolutionProperties) = preSolution
+		HideSolutionNode = FALSE
+	EndGlobalSection
+	GlobalSection(ExtensibilityGlobals) = postSolution
+		SolutionGuid = {9D42438A-086D-4E82-BDE1-B1993FF33BA6}
+	EndGlobalSection
+EndGlobal
